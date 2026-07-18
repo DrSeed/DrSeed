@@ -11,7 +11,7 @@ Proficient in **Python**, **R**, and **Bash** (shell scripting), plus **Nextflow
 - **Pipeline development & NGS data analysis**
   - Built reproducible **Nextflow** pipelines based on **nf-core/Sarek** for somatic variant calling and annotation on ovarian cancer whole-genome sequencing (WGS) data, with containerised **GATK, Mutect2, SnpEff, and VEP**.
   - Experienced across **WGS, WES, bulk RNA-seq, single-cell RNA-seq (scRNA-seq), and microarray** data, using **Docker** and **Git/GitHub** for reproducible, auditable workflows.
-  - Computed **homologous recombination deficiency (HRD)** scores — loss of heterozygosity (LOH), telomeric allelic imbalance (TAI), and large-scale state transitions (LST) — to quantify genomic instability and support precision-oncology decisions.
+  - Computed **homologous recombination deficiency (HRD)** scores loss of heterozygosity (LOH), telomeric allelic imbalance (TAI), and large-scale state transitions (LST) to quantify genomic instability and support precision-oncology decisions.
 
 - **Machine Learning**
   - Benchmarked machine-learning algorithms (**Random Forest, XGBoost, CatBoost, SVM, Logistic Regression, K-means**) for biomarker discovery, including identifying candidate biomarkers of Pulmonary Arterial Hypertension from microarray data.
